@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.1.dmg"><b>⬇︎ Download Junky 1.0.1 for Mac</b></a><br>
+  <a href="https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.2.dmg"><b>⬇︎ Download Junky 1.0.2 for Mac</b></a><br>
   <sub>macOS 14 Sonoma or later · Apple silicon and Intel · 11 MB</sub>
 </p>
 
@@ -31,7 +31,7 @@ selected for you.
 
 ## Install
 
-1. [Download `Junky-1.0.1.dmg`](https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.1.dmg) and open it.
+1. [Download `Junky-1.0.2.dmg`](https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.2.dmg) and open it.
 2. Drag **Junky** onto the **Applications** folder.
 3. Open Junky from Applications. It's signed and notarized by Apple, so it opens like any
    other app.
@@ -56,8 +56,8 @@ If you turned on *Free Up RAM without a password*, turn it off first under
 ## Check your download
 
 ```bash
-shasum -a 256 ~/Downloads/Junky-1.0.1.dmg
+shasum -a 256 ~/Downloads/Junky-1.0.2.dmg
 ```
 
-The result should match `Junky-1.0.1.dmg.sha256` on the
+The result should match `Junky-1.0.2.dmg.sha256` on the
 [release page](https://github.com/LFECode/Junky-releases/releases/latest).

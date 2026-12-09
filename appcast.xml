@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Junky</title>
+    <link>https://github.com/LFECode/Junky-releases</link>
+    <description>Junky updates</description>
+    <language>en</language>
+    <item>
+      <title>Junky 1.0.2</title>
+      <pubDate>Wed, 09 Dec 2026 16:35:07 GMT</pubDate>
+      <sparkle:version>202612091109</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+### What's new in 1.0.2
+- **In-app updates.** From now on Junky tells you when a new version is out and installs it for you: choose **Install Update** and it relaunches on the new version. You can also use **Check for Updates…** in the Junky menu, the menu bar panel or Settings › General.
+- **Signed and notarized by Apple.** Junky now opens like any other app, with no "can't verify" warning and no Open Anyway step. Full Disk Access stays on when Junky updates.
+
+### Coming from 1.0 or 1.0.1?
+Quit Junky, open `Junky-1.0.2.dmg`, drag Junky into Applications and choose **Replace**. Because Junky is now signed by its developer, macOS treats it as a new app once: turn **Full Disk Access** on for Junky again (System Settings › Privacy & Security › Full Disk Access). This is the last update you install by hand.
+
+### Verify
+`shasum -a 256 Junky-1.0.2.dmg` should match `Junky-1.0.2.dmg.sha256`.
+]]></description>
+      <enclosure url="https://github.com/LFECode/Junky-releases/releases/download/v1.0.2/Junky-1.0.2.zip" sparkle:edSignature="8wWqepM04DvB96gYdrBZc3jTnTAg5deBAedr2wBSgrdO6sbKHAuAdzcoyzIG076F0X/7noD9dbdcFWmRSEKoAA==" length="9984894" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
