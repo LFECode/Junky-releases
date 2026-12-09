@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.1.dmg"><b>⬇︎ Download Junky 1.0.1 for Mac</b></a><br>
-  <sub>macOS 14 Sonoma or later · Apple silicon and Intel · 9 MB</sub>
+  <sub>macOS 14 Sonoma or later · Apple silicon and Intel · 11 MB</sub>
 </p>
 
 ## What it does
@@ -33,18 +33,19 @@ selected for you.
 
 1. [Download `Junky-1.0.1.dmg`](https://github.com/LFECode/Junky-releases/releases/latest/download/Junky-1.0.1.dmg) and open it.
 2. Drag **Junky** onto the **Applications** folder.
-3. Open Junky from Applications. Junky isn't notarized by Apple yet, so the first time
-   macOS says it can't verify Junky:
-   - click **Done** (or **OK**),
-   - open **System Settings › Privacy & Security**, scroll down to *"Junky" was blocked…*
-     and click **Open Anyway**, then confirm with your password or Touch ID.
-
-   You only need to do this once.
+3. Open Junky from Applications. It's signed and notarized by Apple, so it opens like any
+   other app.
 4. When Junky asks, turn on **Full Disk Access** (System Settings › Privacy & Security ›
    Full Disk Access › Junky), then quit and reopen Junky. Without it, Junky can't look inside
    the Trash, Mail, Safari and other protected folders.
 
 Junky also lives in your menu bar; look for the little mascot near the clock.
+
+## Updates
+
+From version 1.0.2, Junky updates itself. When a new version is out, it tells you what's new
+and installs it with one click. You can also choose **Junky › Check for Updates…** any time.
+Updates are signed, so Junky only installs genuine releases.
 
 ## Uninstall
 
