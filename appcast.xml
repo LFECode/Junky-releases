@@ -6,6 +6,42 @@
     <description>Junky updates</description>
     <language>en</language>
     <item>
+      <title>Junky 1.0.3</title>
+      <pubDate>Thu, 10 Dec 2026 00:42:45 GMT</pubDate>
+      <sparkle:version>202612091940</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+### What's new in 1.0.3
+A reliability update: a full review of Junky found and fixed about 25 problems.
+
+**Safer removal**
+- **Stop really stops a scan.** A stopped scan no longer keeps running in the background or interrupts the next one.
+- **Emptying the Trash works with "Move junk to the Trash" on.** Before, it reported space freed without deleting anything.
+- **Select All Shown** ticks only the items listed in front of you, never other categories.
+- **Uninstaller acts on the app you're looking at.** The Uninstall button on an app's page removes that app only, the batch button says exactly what it removes, and Reset and Remove Leftovers now ask first.
+- **Uninstalling an app leaves its siblings alone** (for example Chrome and Chrome Canary).
+- More system folders and your keychains are protected from removal, whatever is asked.
+- Startup items on a drive or NAS that isn't connected are no longer offered as broken.
+- Privacy won't remove a browser's files if you opened the browser after scanning.
+
+**Faster**
+- The menu bar panel and the NAS status no longer freeze when a network share is slow or disconnected.
+- Long result lists stay smooth while you tick items.
+
+**Fixes**
+- Smart Care only promises the maintenance tasks it will actually run.
+- Undo after a rescan no longer shows items twice.
+- Space Lens shows the same item count everywhere and leaves a folder once it's removed.
+- Free Up RAM in Maintenance uses password-free mode when it's set up.
+- Each module has its own keyboard shortcut, and more buttons are labelled for VoiceOver.
+
+### Verify
+`shasum -a 256 Junky-1.0.3.dmg` should match `Junky-1.0.3.dmg.sha256`.
+]]></description>
+      <enclosure url="https://github.com/LFECode/Junky-releases/releases/download/v1.0.3/Junky-1.0.3.zip" sparkle:edSignature="l58hizje4nxgtMAwahYpuhi7Cg8u8FD8DaV/5gPTdXIs576xBHKuFVJzxRCyjuj93B87f+qqdku4zGTBWr8iBg==" length="10081552" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Junky 1.0.2</title>
       <pubDate>Wed, 09 Dec 2026 16:35:07 GMT</pubDate>
       <sparkle:version>202612091109</sparkle:version>
